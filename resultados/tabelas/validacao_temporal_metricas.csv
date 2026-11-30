@@ -1,0 +1,61 @@
+﻿DESFECHO,MODELO,PARTICAO,N_DIAS,MAE,RMSE,R2,DESVIO_POISSON_MEDIO
+Total respiratório,B0 ingênuo sazonal (t-7),treino,515,25.1922,32.4418,0.5951,6.5349
+Total respiratório,B0 ingênuo sazonal (t-7),validacao,277,23.9675,30.1742,0.4704,6.0752
+Total respiratório,B0 ingênuo sazonal (t-7),teste,360,24.7917,32.198,0.4498,6.8805
+Total respiratório,B1 calendário,treino,515,18.9018,25.1072,0.7575,3.6727
+Total respiratório,B1 calendário,validacao,277,19.7283,25.9236,0.6091,4.1416
+Total respiratório,B1 calendário,teste,360,19.747,25.9004,0.644,4.415
+Total respiratório,B2 calendário + nível recente,treino,515,15.8523,20.5638,0.8373,2.5968
+Total respiratório,B2 calendário + nível recente,validacao,277,15.9286,20.8765,0.7465,2.7083
+Total respiratório,B2 calendário + nível recente,teste,360,17.037,22.5276,0.7307,3.3495
+Total respiratório,M1 B2 + MP10 (lag 0–1),treino,515,15.6123,20.2479,0.8423,2.5181
+Total respiratório,M1 B2 + MP10 (lag 0–1),validacao,277,15.6163,20.5058,0.7554,2.6458
+Total respiratório,M1 B2 + MP10 (lag 0–1),teste,360,17.7309,23.2537,0.713,3.5871
+Total respiratório,"M2 B2 + MP2,5 (lag 0–1)",treino,515,15.619,20.2109,0.8428,2.5133
+Total respiratório,"M2 B2 + MP2,5 (lag 0–1)",validacao,277,15.8025,20.6905,0.751,2.6987
+Total respiratório,"M2 B2 + MP2,5 (lag 0–1)",teste,360,17.9647,23.5371,0.706,3.6854
+Pneumonia,B0 ingênuo sazonal (t-7),treino,515,15.9942,20.7925,0.5248,4.9317
+Pneumonia,B0 ingênuo sazonal (t-7),validacao,277,13.2058,16.7032,0.3934,3.6798
+Pneumonia,B0 ingênuo sazonal (t-7),teste,360,13.7389,17.5714,0.2866,4.2151
+Pneumonia,B1 calendário,treino,515,12.4194,16.6852,0.694,3.0125
+Pneumonia,B1 calendário,validacao,277,12.9555,17.0721,0.3663,3.3564
+Pneumonia,B1 calendário,teste,360,13.9456,18.1142,0.2419,3.9574
+Pneumonia,B2 calendário + nível recente,treino,515,10.474,13.7846,0.7911,2.1296
+Pneumonia,B2 calendário + nível recente,validacao,277,9.3546,11.9755,0.6882,1.7683
+Pneumonia,B2 calendário + nível recente,teste,360,10.0169,12.679,0.6286,2.1856
+Pneumonia,M1 B2 + MP10 (lag 0–1),treino,515,10.3607,13.6219,0.796,2.0749
+Pneumonia,M1 B2 + MP10 (lag 0–1),validacao,277,9.2504,11.762,0.6992,1.7266
+Pneumonia,M1 B2 + MP10 (lag 0–1),teste,360,10.0964,12.8564,0.6181,2.2406
+Pneumonia,"M2 B2 + MP2,5 (lag 0–1)",treino,515,10.3576,13.5982,0.7967,2.0706
+Pneumonia,"M2 B2 + MP2,5 (lag 0–1)",validacao,277,9.3542,11.8817,0.6931,1.7611
+Pneumonia,"M2 B2 + MP2,5 (lag 0–1)",teste,360,10.1583,12.9015,0.6154,2.2642
+Idosos 60+,B0 ingênuo sazonal (t-7),treino,515,8.0854,10.0567,-0.1029,2.6588
+Idosos 60+,B0 ingênuo sazonal (t-7),validacao,277,8.9639,10.7896,-0.5616,3.1162
+Idosos 60+,B0 ingênuo sazonal (t-7),teste,360,7.9028,9.6955,-0.3566,2.601
+Idosos 60+,B1 calendário,treino,515,5.9074,7.3941,0.4038,1.4007
+Idosos 60+,B1 calendário,validacao,277,6.5251,8.25,0.087,1.7421
+Idosos 60+,B1 calendário,teste,360,6.7615,8.4446,-0.0291,1.9085
+Idosos 60+,B2 calendário + nível recente,treino,515,5.6768,7.0154,0.4633,1.2677
+Idosos 60+,B2 calendário + nível recente,validacao,277,6.2645,7.8764,0.1678,1.5845
+Idosos 60+,B2 calendário + nível recente,teste,360,5.8115,7.3422,0.222,1.4746
+Idosos 60+,M1 B2 + MP10 (lag 0–1),treino,515,5.6524,6.9897,0.4672,1.2588
+Idosos 60+,M1 B2 + MP10 (lag 0–1),validacao,277,6.2182,7.7934,0.1853,1.5551
+Idosos 60+,M1 B2 + MP10 (lag 0–1),teste,360,5.7437,7.2711,0.2371,1.4484
+Idosos 60+,"M2 B2 + MP2,5 (lag 0–1)",treino,515,5.6421,6.9668,0.4707,1.252
+Idosos 60+,"M2 B2 + MP2,5 (lag 0–1)",validacao,277,6.2206,7.7836,0.1873,1.552
+Idosos 60+,"M2 B2 + MP2,5 (lag 0–1)",teste,360,5.7298,7.2442,0.2427,1.4397
+Crianças 0-14,B0 ingênuo sazonal (t-7),treino,515,18.5301,24.7897,0.6001,6.9728
+Crianças 0-14,B0 ingênuo sazonal (t-7),validacao,277,18.1264,22.5094,0.5506,5.9733
+Crianças 0-14,B0 ingênuo sazonal (t-7),teste,360,19.1111,25.0387,0.5331,7.3893
+Crianças 0-14,B1 calendário,treino,515,14.1944,18.9766,0.7657,3.8988
+Crianças 0-14,B1 calendário,validacao,277,14.6741,19.1968,0.6732,4.2365
+Crianças 0-14,B1 calendário,teste,360,18.4448,24.4699,0.554,8.3445
+Crianças 0-14,B2 calendário + nível recente,treino,515,11.7702,15.6608,0.8404,2.7702
+Crianças 0-14,B2 calendário + nível recente,validacao,277,11.7826,15.208,0.7949,2.5784
+Crianças 0-14,B2 calendário + nível recente,teste,360,13.8544,18.1414,0.7549,3.9883
+Crianças 0-14,M1 B2 + MP10 (lag 0–1),treino,515,11.4902,15.3024,0.8476,2.6592
+Crianças 0-14,M1 B2 + MP10 (lag 0–1),validacao,277,11.6795,15.0206,0.7999,2.576
+Crianças 0-14,M1 B2 + MP10 (lag 0–1),teste,360,14.9364,19.6528,0.7123,4.8037
+Crianças 0-14,"M2 B2 + MP2,5 (lag 0–1)",treino,515,11.563,15.3207,0.8473,2.6688
+Crianças 0-14,"M2 B2 + MP2,5 (lag 0–1)",validacao,277,11.8899,15.2085,0.7949,2.6517
+Crianças 0-14,"M2 B2 + MP2,5 (lag 0–1)",teste,360,15.1452,19.8816,0.7056,4.9383

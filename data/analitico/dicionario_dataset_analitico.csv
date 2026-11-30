@@ -1,0 +1,62 @@
+﻿VARIAVEL,DESCRICAO
+DATA,Data (AAAA-MM-DD)
+Y_TOTAL,"Nº diário de internações (SIH-SUS, residentes em SP) — TOTAL"
+Y_TOTAL_URGENCIA,"Nº diário de internações (SIH-SUS, residentes em SP) — TOTAL_URGENCIA"
+Y_PNEUMONIA,"Nº diário de internações (SIH-SUS, residentes em SP) — PNEUMONIA"
+Y_ASMA,"Nº diário de internações (SIH-SUS, residentes em SP) — ASMA"
+Y_DPOC,"Nº diário de internações (SIH-SUS, residentes em SP) — DPOC"
+Y_CRIANCAS_0_14,"Nº diário de internações (SIH-SUS, residentes em SP) — CRIANCAS_0_14"
+Y_ADULTOS_15_59,"Nº diário de internações (SIH-SUS, residentes em SP) — ADULTOS_15_59"
+Y_IDOSOS_60MAIS,"Nº diário de internações (SIH-SUS, residentes em SP) — IDOSOS_60MAIS"
+Y_PNEUMONIA__CRIANCAS_0_14,"Nº diário de internações (SIH-SUS, residentes em SP) — PNEUMONIA × CRIANCAS_0_14"
+Y_PNEUMONIA__ADULTOS_15_59,"Nº diário de internações (SIH-SUS, residentes em SP) — PNEUMONIA × ADULTOS_15_59"
+Y_PNEUMONIA__IDOSOS_60MAIS,"Nº diário de internações (SIH-SUS, residentes em SP) — PNEUMONIA × IDOSOS_60MAIS"
+Y_ASMA__CRIANCAS_0_14,"Nº diário de internações (SIH-SUS, residentes em SP) — ASMA × CRIANCAS_0_14"
+Y_ASMA__ADULTOS_15_59,"Nº diário de internações (SIH-SUS, residentes em SP) — ASMA × ADULTOS_15_59"
+Y_ASMA__IDOSOS_60MAIS,"Nº diário de internações (SIH-SUS, residentes em SP) — ASMA × IDOSOS_60MAIS"
+Y_DPOC__CRIANCAS_0_14,"Nº diário de internações (SIH-SUS, residentes em SP) — DPOC × CRIANCAS_0_14"
+Y_DPOC__ADULTOS_15_59,"Nº diário de internações (SIH-SUS, residentes em SP) — DPOC × ADULTOS_15_59"
+Y_DPOC__IDOSOS_60MAIS,"Nº diário de internações (SIH-SUS, residentes em SP) — DPOC × IDOSOS_60MAIS"
+MP10,"Exposição diária municipal, média centrada das estações (µg/m³)"
+MP10_MEDIA,Média simples diária das estações válidas (µg/m³)
+MP10_N_ESTACOES,Nº de estações com dia válido (>=16 h)
+MP25,"Exposição diária municipal, média centrada das estações (µg/m³)"
+MP25_MEDIA,Média simples diária das estações válidas (µg/m³)
+MP25_N_ESTACOES,Nº de estações com dia válido (>=16 h)
+MP10_LAG0,Exposição defasada em 0 dia(s) (µg/m³)
+MP10_LAG1,Exposição defasada em 1 dia(s) (µg/m³)
+MP10_LAG2,Exposição defasada em 2 dia(s) (µg/m³)
+MP10_LAG3,Exposição defasada em 3 dia(s) (µg/m³)
+MP10_LAG4,Exposição defasada em 4 dia(s) (µg/m³)
+MP10_LAG5,Exposição defasada em 5 dia(s) (µg/m³)
+MP10_LAG6,Exposição defasada em 6 dia(s) (µg/m³)
+MP10_LAG7,Exposição defasada em 7 dia(s) (µg/m³)
+MP10_MM01,Média móvel da exposição dos dias t-0 a t-1 (µg/m³)
+MP10_MM02,Média móvel da exposição dos dias t-0 a t-2 (µg/m³)
+MP10_MM03,Média móvel da exposição dos dias t-0 a t-3 (µg/m³)
+MP10_MM04,Média móvel da exposição dos dias t-0 a t-4 (µg/m³)
+MP10_MM05,Média móvel da exposição dos dias t-0 a t-5 (µg/m³)
+MP10_MM06,Média móvel da exposição dos dias t-0 a t-6 (µg/m³)
+MP10_MM07,Média móvel da exposição dos dias t-0 a t-7 (µg/m³)
+MP25_LAG0,Exposição defasada em 0 dia(s) (µg/m³)
+MP25_LAG1,Exposição defasada em 1 dia(s) (µg/m³)
+MP25_LAG2,Exposição defasada em 2 dia(s) (µg/m³)
+MP25_LAG3,Exposição defasada em 3 dia(s) (µg/m³)
+MP25_LAG4,Exposição defasada em 4 dia(s) (µg/m³)
+MP25_LAG5,Exposição defasada em 5 dia(s) (µg/m³)
+MP25_LAG6,Exposição defasada em 6 dia(s) (µg/m³)
+MP25_LAG7,Exposição defasada em 7 dia(s) (µg/m³)
+MP25_MM01,Média móvel da exposição dos dias t-0 a t-1 (µg/m³)
+MP25_MM02,Média móvel da exposição dos dias t-0 a t-2 (µg/m³)
+MP25_MM03,Média móvel da exposição dos dias t-0 a t-3 (µg/m³)
+MP25_MM04,Média móvel da exposição dos dias t-0 a t-4 (µg/m³)
+MP25_MM05,Média móvel da exposição dos dias t-0 a t-5 (µg/m³)
+MP25_MM06,Média móvel da exposição dos dias t-0 a t-6 (µg/m³)
+MP25_MM07,Média móvel da exposição dos dias t-0 a t-7 (µg/m³)
+T,Dias desde 01/01/2015 (tendência)
+ANO,Ano
+MES,Mês
+DIA_SEMANA,Dia da semana (0=segunda)
+FERIADO,"1 se feriado nacional, estadual ou municipal (SP)"
+DOY,Dia do ano
+SUBNOTIFICACAO_PROCESSAMENTO,1 para dez/2018 (internações processadas em 2019 ausentes)

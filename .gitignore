@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+# SIH-SUS: arquivos públicos grandes (~750 MB) — obter no DATASUS (docs/obtencao_dos_dados.md)
+data/raw/parquet_2015_2018/*.dbc
+# intermediários regeneráveis pelo pipeline
+data/interim/
+# escopo antigo
+data/legado/
+~$*

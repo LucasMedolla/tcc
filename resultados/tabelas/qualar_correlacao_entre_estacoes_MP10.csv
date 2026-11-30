@@ -1,0 +1,6 @@
+﻿ESTACAO,Congonhas,Grajaú-Parelheiros,Itaim Paulista,Marg. Tietê-Pte Remédios,Pinheiros
+Congonhas,1.0,0.738,0.891,0.902,0.923
+Grajaú-Parelheiros,0.738,1.0,0.8,0.796,0.852
+Itaim Paulista,0.891,0.8,1.0,0.858,0.882
+Marg. Tietê-Pte Remédios,0.902,0.796,0.858,1.0,0.944
+Pinheiros,0.923,0.852,0.882,0.944,1.0
